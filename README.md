@@ -1,35 +1,66 @@
-Hey there! 👋 I'm Subhan Basha
 
-CSE Student | Python & Java | Software Development | AI & Generative AI
+<h1 align="center">Hey there! 👋 I'm Subhan Basha</h1>
 
-Welcome to my GitHub profile! I'm a Computer Science Engineering student passionate about technology, problem-solving, and building innovative solutions.
+<h3 align="center">CSE Student | Software Development | AI & Generative AI</h3>
 
-🎓 B.Tech – Computer Science Engineering | 2027
+<p align="center">
+  Passionate about technology, building innovative applications, and solving real-world problems.
+</p>
 
-💻 Interested in Software Development and Artificial Intelligence.
+---
 
-🌱 Currently exploring Generative AI and modern development technologies.
+### 👨‍💻 About Me
 
-🧠 Passionate about learning new technologies and solving real-world problems.
+- 🎓 B.Tech – Computer Science Engineering | 2027
+- 💻 Interested in Software Development and Artificial Intelligence.
+- 🤖 Exploring Generative AI, LLMs, RAG, and AI Agents.
+- 🌱 Always learning and building something new.
+- 🤝 Believe in teamwork, continuous learning, and innovation.
 
-🤝 Believe in teamwork, continuous learning, and building impactful solutions.
+---
 
-🚀 Areas of Interest
+### 🛠️ My Tech Stack
 
-Artificial Intelligence
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,nodejs,express,flask,fastapi,mysql,postgres,git,github,vscode&perline=7" />
+</p>
 
-Generative AI & AI Agents
+### 🤖 AI & Generative AI
 
-Software Development
+<p align="left">
+  <img src="https://img.shields.io/badge/LLMs-8E44AD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-0A9396?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Agents-FF9800?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge" />
+</p>
 
-Problem Solving
+---
 
-🤝 Connect With Me
+### 🚀 Areas of Interest
 
-📧 Email: subhanbasha.025@gmail.com
+- Artificial Intelligence
+- Generative AI & AI Agents
+- Software Development
+- Problem Solving
 
-💼 LinkedIn: Let's Connect
+---
 
-🐙 GitHub: @subhan-bashaa
+### 🤝 Connect With Me
 
-⭐ Learning, Building & Growing Every Day.
+<p align="left">
+  <a href="https://github.com/subhan-bashaa">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:subhanbasha.025@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">✨ Learn | Build | Innovate | Grow ✨</h3>
